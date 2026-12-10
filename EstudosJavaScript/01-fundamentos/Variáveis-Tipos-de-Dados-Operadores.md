@@ -102,8 +102,8 @@ Os operadores de atribuição atribuem valores a variáveis.
 
 - `=`: Atribuição simples
 - `+=`: Atribuição com adição
-- `=`: Atribuição com subtração
-- `=`: Atribuição com multiplicação
+- `-=`: Atribuição com subtração
+- `*=`: Atribuição com multiplicação
 - `/=`: Atribuição com divisão
 - `%=`: Atribuição com módulo
 

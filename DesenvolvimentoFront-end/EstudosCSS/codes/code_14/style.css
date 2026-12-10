@@ -1,0 +1,25 @@
+.box{
+    border-width: 5px;
+    border-style: solid;
+    width: 340px;
+
+}
+
+.example1{
+   /* border-width:15px;
+    border-style: dotted;
+    width: 340px;
+    border-color: rgb(94, 161, 94) rgb(109, 109, 204);
+*/
+
+   /*Agrupando*/
+   width: 340px;
+   border: 15px solid green;
+   border-radius: 15px;
+}
+
+.exemple-2{
+    
+    border: 50px solid;
+    border-image-source: linear-gradient(rgb(236, 13, 13), rgb(73, 255, 73));
+}

@@ -113,3 +113,36 @@ Propriedade Background
 
 - É a shorthand que reúne várias propriedades de fundo em uma única linha.
 - Exemplo: `background: #fff url('img.jpg') center/cover no-repeat fixed;`.
+
+#### Bordas
+- comandos e explicação:
+- `border`: define a largura, estilo e cor da borda de um elemento.
+- `border-width`: define a largura da borda.
+- `border-style`: define o estilo da borda (solid, dashed, dotted, etc).
+- `border-color`: define a cor da borda.
+- `border-radius`: define o arredondamento dos cantos da borda.
+- `border-image`: permite usar uma imagem como borda, definindo como ela será cortada e repetida.
+
+> Espesura:
+- solid, medium, thick, thin, 1px, 2px, 3px, 4px, 5px, 6px, 7px, 8px, 9px, 10px.
+- Propriedade border:
+```css
+div {
+	border-left: 5px solid red;
+	border-right: 5px solid blue;
+	border-top: 5px solid green;
+	border-bottom: 5px solid yellow;
+}
+```
+
+> Border Image Source:
+- Define a imagem que será usada como borda.
+```css
+div {
+	border-image-source: url('border.png');
+	border-image-slice: 30; /* Define a fatia da imagem para criar a borda */
+	border-image-width: 10px; /* Define a largura da borda */
+	border-image-outset: 5px; /* Define o deslocamento da borda */
+	border-image-repeat: stretch; /* Define como a imagem será repetida */
+}
+```
