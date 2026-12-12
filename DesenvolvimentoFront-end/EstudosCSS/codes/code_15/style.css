@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Turret+Road:wght@200;300;400;500;700;800&display=swap');
+
+@font-face {
+    font-family: Turret;
+    src: url(fonts/TurretRoad-Bold.ttf);
+}
+
+h1 {
+    font-family: Turret;
+}
+
+ul {
+    font-family: 'Press Start 2P';
+}
+
+.font-size_container {
+    font-size: xx-large;
+}

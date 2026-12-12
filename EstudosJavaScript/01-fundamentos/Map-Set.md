@@ -77,23 +77,3 @@ console.log(mySet.has(1)); // Output: false
 ```javascript
 const mySet = new Set([1, 2, 3]);
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
