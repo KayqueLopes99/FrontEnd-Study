@@ -1,0 +1,49 @@
+.box-shadow_container{
+    box-shadow: 21px 10px 5px rgba(13, 68, 24, 0.5);
+
+    padding: 20px; 
+    background-color: #8ed6a1;
+    
+    width: 300px;
+    margin: 20px auto;
+
+    border: 10px solid #0d4418;
+}
+
+.text-shadow_container{
+    text-shadow: 5px 5px 5px rgba(13, 68, 24, 0.5);
+
+    padding: 20px; 
+    background-color: #8ed6a1;
+    
+    width: 300px;
+    margin: 20px auto;
+
+    border: 10px solid #0d4418;
+}
+
+.opacity_container{
+    opacity: 0.5;
+
+    padding: 20px; 
+    background-color: #8ed6a1;
+    
+    width:auto;
+    margin: 200px;
+
+    border: 10px solid #0d4418;
+    overflow: scroll;
+}
+
+.overflow_container{
+    overflow: scroll;
+
+    padding: 20px; 
+    background-color: #8ed6a1;
+    
+    width: 300px;
+    height: 100px;
+    margin: 20px auto;
+
+    border: 10px solid #0d4418;
+}

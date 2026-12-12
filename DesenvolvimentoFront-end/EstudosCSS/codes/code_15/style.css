@@ -16,3 +16,19 @@ ul {
 .font-size_container {
     font-size: xx-large;
 }
+
+.font-style_container {
+    font-style: italic;
+}
+
+.font-weight_container {
+    font-weight: bold;
+}
+
+.font-variant_container {
+    font-variant: small-caps;
+}
+
+.line-height_container {
+    line-height: 5;
+}

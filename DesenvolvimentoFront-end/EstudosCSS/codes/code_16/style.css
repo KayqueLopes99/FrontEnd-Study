@@ -1,0 +1,46 @@
+.text-transform_container{
+    text-transform: uppercase;
+}
+
+.text-align_container{
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+.text-decoration_container{
+    text-decoration: underline solid rgb(22, 74, 42) 4px;
+}
+
+.text-indent_container{
+    text-indent: 50px;
+}
+
+.letter-spacing_container{
+    letter-spacing: 10px;
+}
+
+.word-spacing_container{
+    word-spacing: 20px;
+}
+
+
+
+.word-Wrap_container{
+    background-color: #d1a7da;
+    width: 100px;
+    word-wrap: break-word;
+    
+}
+
+.Word-break_container{
+    background-color: #aceceb;
+    width: 100px;
+    word-break: break-all;
+}
+
+.text-overflow_container{
+    background-color: #f0f0f0;
+    width: 100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
