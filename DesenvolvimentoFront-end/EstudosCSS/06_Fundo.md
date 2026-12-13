@@ -480,6 +480,10 @@ h1 {
 }
 ```
 
+> linear-gradient:
+>
+> A função `linear-gradient()` cria uma transição suave entre duas ou mais cores ao longo de uma linha reta. No exemplo, `90deg` define a direção da transição da esquerda para a direita, começando em vermelho (`red`) e terminando em azul (`blue`).
+
 Nesse caso, o fundo é recortado seguindo o formato do texto.
 
 É bastante utilizado para criar textos com:

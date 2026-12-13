@@ -28,7 +28,9 @@ img {
 
 
 ### Margin
-`margin` cria espaço externo entre o elemento e os elementos ao redor. É possível definir valores individuais para cada lado ou usar a forma abreviada.
+`margin` cria espaço externo ao elemento, separando-o dos elementos próximos. Pense nela como o espaço vazio entre uma caixa e as outras caixas ao seu redor.
+
+É possível definir o espaço de cada lado separadamente (`margin-top`, `margin-right`, `margin-bottom` e `margin-left`) ou usar a forma abreviada. No exemplo abaixo, `16px` aplica espaço acima e abaixo, enquanto `auto` centraliza o elemento horizontalmente.
 
 ```css
 .card {
@@ -36,8 +38,10 @@ img {
 }
 ```
 
-### Padding 
-`padding` cria espaço interno entre o conteúdo e a borda do elemento. Também pode ser definido individualmente ou com uma declaração abreviada.
+### Padding
+`padding` cria espaço interno ao elemento, entre o conteúdo e a borda. Pense nele como o preenchimento dentro de uma caixa: ele afasta o texto ou a imagem das bordas.
+
+Assim como `margin`, o `padding` pode ser definido para cada lado individualmente (`padding-top`, `padding-right`, `padding-bottom` e `padding-left`) ou com a forma abreviada. No exemplo abaixo, `24px` cria o mesmo espaço interno em todos os lados.
 
 ```css
 .card {

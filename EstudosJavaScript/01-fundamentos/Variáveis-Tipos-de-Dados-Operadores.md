@@ -122,6 +122,9 @@ x %= 3; // x = x % 3 (x é atualizado para 1)
 - `++`: Incremento (aumenta o valor em 1)
 - `--`: Decremento (diminui o valor em 1)
 
+> Pré-encremento: `++x` (incrementa antes de usar o valor)
+> Pós-incremento: `x++` (usa o valor antes de incrementar)
+
 
 
 ### **Operadores de Comparação**
@@ -204,3 +207,16 @@ console.log(y); // Output: null
 let resultado = 0 / 0;
 console.log(resultado); // Output: NaN
 ```
+
+
+### Math
+- A biblioteca Math em JavaScript fornece métodos e propriedades para realizar operações matemáticas avançadas, como arredondamento, cálculo de raízes quadradas, geração de números aleatórios e muito mais. Por exemplo:
+
+```javascript
+let numero = 4.7;
+console.log(Math.round(numero)); // Arredonda para o inteiro mais próximo: Output: 5
+console.log(Math.sqrt(16)); // Calcula a raiz quadrada: Output: 4
+console.log(Math.random()); // Gera um número aleatório entre 0 e 1
+``` 
+
+- 

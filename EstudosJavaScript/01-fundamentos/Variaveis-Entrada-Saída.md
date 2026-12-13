@@ -1,5 +1,7 @@
 ## Variáveis, Entrada e Saída de dados em Javascript
-- Variáveis são usadas para armazenar dados. Em JavaScript, você pode declarar uma variável usando as palavras-chave `var`, `let` ou `const`. A diferença entre elas está no escopo e na mutabilidade da variável.
+- Variáveis são usadas para armazenar dados. 
+- Em JS, você pode declarar uma variável usando as palavras-chave `var`, `let` ou `const`. 
+- A diferença entre elas está no escopo e na mutabilidade da variável.
 
 - Nomenclarura de variáveis: camelCase, ou seja, a primeira letra da primeira palavra é minúscula e a primeira letra de cada palavra subsequente é maiúscula. Exemplo: num1, num2, soma.
 
