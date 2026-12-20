@@ -1,6 +1,9 @@
 ## 1 - O que é JSON?
 JSON (JavaScript Object Notation) é um formato leve de troca de dados, fácil de ler e escrever para humanos, e fácil de analisar e gerar para máquinas. Ele é amplamente utilizado para transmitir dados entre um servidor e um cliente em aplicações web.
 
+- JSON requer aspas duplas para serem usadas em torno de strings e nomes de propriedades. 
+- Aspas simples não são válidas.
+
 - Transmissão de dados. 
 
 ### 2 - Estrutura do JSON
@@ -33,7 +36,7 @@ As propriedades sempre tem aspas duplas.
 { 
    "cliente": { 
     "id": 2020, 
-    "nome": "Maria Aparecida" 
+    "nome": "Maria" 
    }, 
    "pagamentos": [ 
     { 
@@ -69,6 +72,22 @@ const jsonString = JSON.stringify(pessoa);
 console.log(jsonString); // Resultado: '{"nome":"Kayque","idade":21,"profissao":"Desenvolvedor"}'
 
 ```
+
+
+#### Como abrir, ler e visualizar arquivos .json?" 
+Uma maneira fácil e prática de ler e validar um arquivo JSON é através de um visualizador online gratuito (basta procurar por "visualizador online JSON" em seu navegador) ou programaticamente usando `JSON.parse()` em JavaScript: 
+
+```javascript 
+// Lendo JSON de arquivo em Node.js 
+const fs = require('fs'); 
+const data = JSON.parse(fs.readFileSync('arquivo.json', 'utf8')); 
+// Lendo JSON no navegador via fetch 
+fetch('dados.json') 
+  .then(response => response.json()) 
+  .then(data => console.log(data)); 
+```
+L
+
 
 > O JSON é puramente um formato de dados — contém apenas propriedades, sem métodos.
 

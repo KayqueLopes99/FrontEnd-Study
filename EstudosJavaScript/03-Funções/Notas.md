@@ -1,5 +1,6 @@
 ## Funções
-- Funções são blocos de código reutilizáveis que realizam uma tarefa específica. Elas permitem organizar o código, evitar repetição e facilitar a manutenção.
+- Funções são blocos de código reutilizáveis que realizam uma tarefa específica. 
+- Elas permitem organizar o código, evitar repetição e facilitar a manutenção.
 
 - Pode ser invocada.
 - Pode receber parâmetros, que são valores passados para a função quando ela é chamada. Esses parâmetros podem ser usados dentro da função para realizar operações ou cálculos.
@@ -91,13 +92,6 @@ console.log(contador1()); // Output: 2
 const saudacaoExpressao = function(nome) {
     console.log(`Olá, ${nome}! Seja bem-vindo!`);
 };
-```
-
-### Functions constructor
-- Functions constructor é uma forma de criar funções usando o construtor `Function`. No entanto, essa abordagem é geralmente desencorajada devido a questões de segurança e desempenho.
-
-```javascript
-const saudacaoConstructor = new Function('nome', 'console.log(`Olá, ${nome}! Seja bem-vindo!`);');
 ```
 
 ### Generator functions

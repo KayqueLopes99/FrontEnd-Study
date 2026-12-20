@@ -1,5 +1,6 @@
 ### Estruturas Condicionais
-- As estruturas condicionais permitem que o programa tome decisões com base em condições específicas. Em JavaScript, as principais estruturas condicionais são `if`, `else if`, `else` e o operador ternário.
+- As estruturas condicionais permitem que o programa tome decisões com base em condições específicas. 
+- `if`, `else if`, `else` e o operador ternário.
 
 - Ternario é uma forma concisa de escrever uma expressão condicional. Ele é útil para atribuir valores a variáveis com base em uma condição, sem a necessidade de usar uma estrutura `if` completa.
 > Sintaxe do operador ternário:
@@ -8,6 +9,16 @@ condição ? expressão_se_verdadeira : expressão_se_falsa;
 ```
 
 
+> Sintaxe geral:
+```javascript
+if (condição) {
+    // código a ser executado se a condição for verdadeira
+} else if (outra_condição) {
+    // código a ser executado se a outra condição for verdadeira
+} else {
+    // código a ser executado se todas as condições anteriores forem falsas
+}
+```
 
 #### 1. `if`
 - A estrutura `if` é usada para executar um bloco de código se uma condição for verdadeira
@@ -99,15 +110,4 @@ if (idade >= 18) {
     window.location.href = "homeinfantil.html";
 }
 
-```
-
-> Sintaxe geral:
-```javascript
-if (condição) {
-    // código a ser executado se a condição for verdadeira
-} else if (outra_condição) {
-    // código a ser executado se a outra condição for verdadeira
-} else {
-    // código a ser executado se todas as condições anteriores forem falsas
-}
 ```

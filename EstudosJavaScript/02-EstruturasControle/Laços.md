@@ -1,5 +1,7 @@
 ## Repetições e Laços de Controle
-- Os laços são usados em JavaScript para realizar tarefas repetidas com base em uma condição. As condições tipicamente retornam true ou false. Um laço continuará em execução até que a condição definida retorne false.
+- Os laços são usados em para realizar tarefas repetidas com base em uma condição. 
+- As condições tipicamente retornam true ou false. 
+- Um laço continuará em execução até que a condição definida retorne false.
 
 ### Laços de Controle
 #### 1. `for`
@@ -27,6 +29,7 @@ for (inicialização; condição; incremento) {
 
 #### 2. `while`
 - O laço `while` é usado para repetir um bloco de código enquanto uma condição for verdadeira.
+
 ```javascript
 let contador = 0;
 while (contador < 5) {
@@ -34,7 +37,9 @@ while (contador < 5) {
     contador++;
 }
 ```
+
 > Sintaxe:
+
 ```javascript
 while (condição) {
     // código a ser executado

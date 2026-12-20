@@ -1,5 +1,6 @@
 ## Metodos de String
-Em JavaScript, métodos de string são funções embutidas que nos permitem manipular textos facilmente. **Um detalhe crucial:** métodos de string não modificam a string original (strings são imutáveis em JS); eles sempre retornam uma *nova* string.
+Métodos de string são funções embutidas que nos permitem manipular textos facilmente.
+- Métodos de string não modificam a string original (strings são imutáveis em JS); eles sempre retornam uma *nova* string.
 
 > Template strings:
 ```javascript
