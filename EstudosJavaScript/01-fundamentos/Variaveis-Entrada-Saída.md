@@ -1,3 +1,12 @@
+## Input - Process - Output
+- Input: entradas.
+- Output: saída.
+- Process: verificações e ações para realizar o pedido do usuário.
+
+#### Conceito de features
+- são funcionalidades, recursos ou características específicas que um sistema entrega para resolver um problema ou agregar valor ao usuário.
+
+
 ## Variáveis, Entrada e Saída de dados em Javascript
 - Variáveis são usadas para armazenar dados. 
 - Em JS, você pode declarar uma variável usando as palavras-chave `var`, `let` ou `const`. 

@@ -23,7 +23,7 @@ for (inicialização; condição; incremento) {
 - incremento: é a expressão que é executada após cada iteração do laço. Normalmente, é usada para atualizar a variável de controle, como incrementá-la ou decrementá-la.
 
 
-
+.
 
 
 
@@ -150,6 +150,14 @@ for (let fruta of frutas) {
 // laranja
 ```
 
+### `forEach`
+- O método `forEach` executa uma função para cada elemento de um array.
+```javascript
+const frutas = ["maçã", "banana", "laranja"];
+frutas.forEach((fruta) => {
+    console.log(fruta);
+});
+```
 
 ### switch
 - O comando `switch` é usado para executar diferentes blocos de código com base no valor
