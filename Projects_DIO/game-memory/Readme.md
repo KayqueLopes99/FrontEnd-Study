@@ -1,6 +1,6 @@
 # PokéWater Memory
 
-Jogo da memória temático desenvolvido com **HTML**, **CSS** e **JavaScript** puro, como entrega do desafio de projeto da **DIO** (*Criando um jogo da memória com emojis utilizando JavaScript*).
+Jogo da memória temático desenvolvido com **HTML**, **CSS** e **JavaScript**, como entrega do desafio de projeto da **DIO** (*Criando um jogo da memória com emojis utilizando JavaScript*).
 
 ## Sobre o Projeto
 
