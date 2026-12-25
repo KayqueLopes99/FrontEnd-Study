@@ -111,3 +111,22 @@ console.log(contador.next().value); // Output: 0
 console.log(contador.next().value); // Output: 1
 console.log(contador.next().value); // Output: 2
 ```
+
+### Função imediatamente invocada (IIFE)
+- IIFE (*Immediately Invoked Function Expression*) é uma função definida como expressão e executada imediatamente após ser criada.
+- Ela cria um escopo próprio, ajudando a evitar que variáveis internas sejam acessadas diretamente fora da função. Também pode receber argumentos.
+
+```javascript
+(function (nome) {
+    const mensagem = `Olá, ${nome}!`;
+    console.log(mensagem);
+})("Maria"); // Executa imediatamente, exibindo: Olá, Maria!
+```
+
+Uma IIFE também pode ser escrita com arrow function:
+
+```javascript
+((nome) => {
+    console.log(`Olá, ${nome}!`);
+})("Maria");
+```
