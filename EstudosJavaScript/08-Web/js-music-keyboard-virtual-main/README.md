@@ -11,7 +11,7 @@ Simulador de piano virtual desenvolvido com HTML, CSS e JavaScript puro como pro
 ## Tecnologias utilizadas
 - **HTML5**
 - **CSS3**
-- **JavaScript (ES6+)**
+- **JavaScript**
 
 ## Como executar
 1. Clone este repositório ou baixe os arquivos.
